@@ -5,7 +5,7 @@
 
 ### Launcher Guide
 
-* [Installation](https://github.com/MehVahdJukaar/Supplementaries/wiki/Redstone-Blocks)
+* [Installation](https://github.com/Redllamaaa/tsmplauncher/wiki/Launcher-Installation)
 * [Features](https://github.com/MehVahdJukaar/Supplementaries/wiki/Functional-Blocks)
 
 ### TotemSMP Guide
