@@ -72,6 +72,7 @@ Adds a list of mods on the server.
   * [Fabrishot](https://modrinth.com/mod/fabrishot)
   * [Fadeless](https://modrinth.com/mod/fadeless)
   * [FastQuit](https://modrinth.com/mod/fastquit)
+  * [Just Enough Items](https://modrinth.com/mod/jei)
   * [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)
   * [Language Reload](https://modrinth.com/mod/language-reload)
   * [Model Gap Fix](https://modrinth.com/mod/modelfix)
