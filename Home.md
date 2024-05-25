@@ -44,6 +44,7 @@ Adds a list of mods on the server.
   * [Moonlight Lib](https://modrinth.com/mod/moonlight)
   * [More Culling](https://modrinth.com/mod/moreculling)
   * [OptiGUI](https://modrinth.com/mod/optigui)
+  * [Polymorph](https://modrinth.com/mod/polymorph)
   * [Puzzle](https://modrinth.com/mod/puzzle)
   * [Puzzles Lib](https://modrinth.com/mod/puzzles-lib)
   * [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options)
