@@ -15,5 +15,12 @@ Adds a list of mods on the server.
 * [Advancement Information](https://modrinth.com/mod/advancementinfo)
 * []()
 * []()
-
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 
