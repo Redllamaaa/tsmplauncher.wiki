@@ -16,6 +16,7 @@ Adds a list of mods on the server.
   * [Advancement Information](https://modrinth.com/mod/advancementinfo)
   * [Amendments](https://modrinth.com/mod/amendments)
   * [Animatica](https://modrinth.com/mod/animatica)
+  * [AppleSkin](https://modrinth.com/mod/appleskin)
   * [Athena](https://modrinth.com/mod/athena-ctm)
   * [Balm](https://modrinth.com/mod/balm)
   * [CIT Resewn](https://modrinth.com/mod/cit-resewn)
