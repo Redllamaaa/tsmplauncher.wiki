@@ -1,6 +1,6 @@
 # Wiki
 * [**Home**](https://github.com/Redllamaaa/tsmplauncher/wiki)
-
+  * [Mod List](https://github.com/Redllamaaa/tsmplauncher/wiki#mod-list)
 # TotemSMP Contents
 
 # Launcher Contents
