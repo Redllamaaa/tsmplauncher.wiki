@@ -1,5 +1,7 @@
-# Contents
+# TotemSMP Contents
 * [**Home**](https://github.com/Redllamaaa/tsmplauncher/wiki)
+
+# Launcher Contents
 * [**Download and Install**](https://github.com/Redllamaaa/tsmplauncher/wiki/Launcher-Installation)
   * [Where to Download](https://github.com/Redllamaaa/tsmplauncher/wiki/Launcher-Installation#downloads)
   * [Installation](https://github.com/Redllamaaa/tsmplauncher/wiki/Launcher-Installation#installation-guide)
