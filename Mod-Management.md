@@ -10,7 +10,7 @@ Built-in mods are provided by the server and automatically updated by the launch
 
 Required mods are required to join the server and are always enabled.
 
-<img src="https://imgur.com/UqV5fyy" height="75%" width="75%" alt="Required Mods">
+<img src="https://i.imgur.com/UqV5fyy.png" height="75%" width="75%" alt="Required Mods">
 
 #### Optional Mods
 
