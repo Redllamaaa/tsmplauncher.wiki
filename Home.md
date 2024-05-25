@@ -23,6 +23,7 @@ Adds a list of mods on the server.
   * [Chipped](https://modrinth.com/mod/chipped)
   * [Cloth Config API](https://modrinth.com/mod/cloth-config)
   * [Comforts](https://modrinth.com/mod/comforts)
+  * [Configured](https://www.curseforge.com/minecraft/mc-mods/configured)
   * [Continuity](https://modrinth.com/mod/continuity)
   * [Debugify](https://modrinth.com/mod/debugify)
   * [Dynamic FPS](https://modrinth.com/mod/dynamic-fps)
