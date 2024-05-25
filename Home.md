@@ -9,4 +9,11 @@
 * [Java Management](../wiki/Java-Management)
 * [Auto-Updates](../wiki/Auto-Updates)
 
+## Mod List
+Adds a list of mods on the server.
+
+* [Advancement Information](https://modrinth.com/mod/advancementinfo)
+* []()
+* []()
+
 
