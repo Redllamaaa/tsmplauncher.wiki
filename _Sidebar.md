@@ -14,4 +14,4 @@
   * [Manual Java Installation](https://github.com/Redllamaaa/tsmplauncher/wiki/Java-Management#manually-installing-a-valid-version-of-java)
   * [Allocate More RAM](https://github.com/Redllamaaa/tsmplauncher/wiki/Java-Management#change-minimum-or-maximum-ram)
   * [Custom JVM Arguments](https://github.com/Redllamaaa/tsmplauncher/wiki/Java-Management#modify-jvm-arguments)
-* [**Auto-Updates**](https://github.com/dscalzi/HeliosLauncher/wiki/Auto-Updates)
+* [**Auto-Updates**](https://github.com/Redllamaaa/tsmplauncher/wiki/Auto-Updates)
