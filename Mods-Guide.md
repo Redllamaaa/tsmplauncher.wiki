@@ -6,6 +6,7 @@ Here is a bunch of guides on different mods and how they work!
 ***
 
 ## Just Enough Items
+[Mod Wiki](https://ftb.fandom.com/wiki/JEI)
 
 ### Using JEI
 JEI's search box can be seen from (almost) any GUI in the bottom right of the screen. Hovering over an item and pressing the "R" key (for Recipe) will display that item's recipe while pressing the "U" key (for Use) shows what that item can be used to create through crafting grids. Both of these keys can be changed in the mod's config file. Double-clicking the search box will visually filter any inventories, including all chests for items that match the search field's criteria. Items that do not match the current search will be grayed out. Double-clicking again will turn off the search mode.
@@ -38,6 +39,7 @@ To select the search box without clicking on it, the player can press Control + 
 ***
 
 ## Farmer's Delight
+[Mod Wiki](https://farmersdelight.fandom.com/wiki/Farmer%27s_Delight_Wiki)
 
 Farmer's Delight is a mod that gently expands upon farming and cooking in Minecraft. Using a simple cooking system and a few familiar ingredients, you'll be able to prepare a wide variety of hearty meals: from sandwiches to salads and stews, from beautiful desserts to mouth-watering feasts, no ingredient will be left behind in your kitchen! It also introduces a rich set of utilities: a way to improve the very soil your crops grow in, a brand new kind of tool to scavenge resources with, cute decorations for your builds, and many blocks and items to help you on your adventure!
 
