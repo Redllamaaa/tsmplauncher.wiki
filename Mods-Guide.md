@@ -46,4 +46,13 @@ Farmer's Delight is a mod that gently expands upon farming and cooking in Minecr
 ### Recipes
 [Recipe List](https://docs.google.com/document/d/1f1asmwPogQuFtnAtQX7oUlB-HDmaVWoFzyBGoUfOz-U/edit#heading=h.o407yjj837vd) This is a full list of all the recipes within Farmer's Delight, as the JEI Doesn't show some of them!
 
+***
 
+## Simple Voice Chat
+[Mod Wiki](https://modrinth.com/plugin/simple-voice-chat)
+
+### The GUI
+You can open the voice chat GUI by pressing the V key. This allows you to open the settings, group chats, mute yourself, disable the voice chat, start/stop a recording and hide all icons.
+
+### Group Chats
+Group chats allow you to talk to players that are not in your vicinity. To open the group chat interface, either press the group button in the voice chat GUI or just press the G key.
