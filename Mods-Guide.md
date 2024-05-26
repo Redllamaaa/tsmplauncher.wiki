@@ -1,6 +1,8 @@
 
 # Mod Guides
 
+Here is a bunch of guides on different mods and how they work!
+
 ## Just Enough Items
 
 ### Using JEI
