@@ -4,6 +4,7 @@
 # TotemSMP Contents
 * [Mods Guide](https://github.com/Redllamaaa/tsmplauncher/wiki/Mods-Guide)
   * [Just Enough Items](https://github.com/Redllamaaa/tsmplauncher/wiki/Mods-Guide#just-enough-items)
+  * [Farmer's Delight](https://github.com/Redllamaaa/tsmplauncher/wiki/Mods-Guide#farmers-delight)
 
 # Launcher Contents
 * [**Download and Install**](https://github.com/Redllamaaa/tsmplauncher/wiki/Launcher-Installation)
