@@ -39,6 +39,8 @@ To select the search box without clicking on it, the player can press Control + 
 
 ## Farmer's Delight
 
+Farmer's Delight is a mod that gently expands upon farming and cooking in Minecraft. Using a simple cooking system and a few familiar ingredients, you'll be able to prepare a wide variety of hearty meals: from sandwiches to salads and stews, from beautiful desserts to mouth-watering feasts, no ingredient will be left behind in your kitchen! It also introduces a rich set of utilities: a way to improve the very soil your crops grow in, a brand new kind of tool to scavenge resources with, cute decorations for your builds, and many blocks and items to help you on your adventure!
+
 ### Recipes
 [Recipe List](https://docs.google.com/document/d/1f1asmwPogQuFtnAtQX7oUlB-HDmaVWoFzyBGoUfOz-U/edit#heading=h.o407yjj837vd) This is a full list of all the recipes within Farmer's Delight, as the JEI Doesn't show some of them!
 
