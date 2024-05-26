@@ -39,6 +39,7 @@ To select the search box without clicking on it, the player can press Control + 
 
 ## Farmer's Delight
 
-### [Recipe List](https://docs.google.com/document/d/1f1asmwPogQuFtnAtQX7oUlB-HDmaVWoFzyBGoUfOz-U/edit#heading=h.o407yjj837vd) This is a full list of all the recipes within Farmer's Delight, as the JEI Doesn't show some of them!
+### Recipes
+[Recipe List](https://docs.google.com/document/d/1f1asmwPogQuFtnAtQX7oUlB-HDmaVWoFzyBGoUfOz-U/edit#heading=h.o407yjj837vd) This is a full list of all the recipes within Farmer's Delight, as the JEI Doesn't show some of them!
 
 
