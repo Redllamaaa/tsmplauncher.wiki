@@ -3,7 +3,7 @@
   * [Mod List](https://github.com/Redllamaaa/tsmplauncher/wiki#mod-list)
 # TotemSMP Contents
 * [Mods Guide](https://github.com/Redllamaaa/tsmplauncher/wiki/Mods-Guide)
-  * [JEI](https://github.com/Redllamaaa/tsmplauncher/wiki/Mods-Guide#just-enough-items)
+  * [Just Enough Items](https://github.com/Redllamaaa/tsmplauncher/wiki/Mods-Guide#just-enough-items)
 
 # Launcher Contents
 * [**Download and Install**](https://github.com/Redllamaaa/tsmplauncher/wiki/Launcher-Installation)
