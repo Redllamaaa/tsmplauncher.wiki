@@ -3,6 +3,8 @@
 
 Here is a bunch of guides on different mods and how they work!
 
+***
+
 ## Just Enough Items
 
 ### Using JEI
@@ -31,5 +33,12 @@ To select the search box without clicking on it, the player can press Control + 
 
 ### Tooltip
 * Enabling this option will allow the player to search by tooltip by using the "#" key before their search.
+
+
+***
+
+## Farmer's Delight
+
+### [Recipe List](https://docs.google.com/document/d/1f1asmwPogQuFtnAtQX7oUlB-HDmaVWoFzyBGoUfOz-U/edit#heading=h.o407yjj837vd) This is a full list of all the recipes within Farmer's Delight, as the JEI Doesn't show some of them!
 
 
